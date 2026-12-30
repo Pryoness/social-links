@@ -1,5 +1,11 @@
 # Editions
 
+## Social Profile · Edition 2
+
+Updated features
+
+- **Profile layout** — Matches the sky to local daylight without requesting precise location and keeps the share window close button centered.
+
 ## Social Profile · Edition 1
 
 Included features

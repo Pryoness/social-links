@@ -2,7 +2,7 @@
 
 A customizable profile page for presenting a collection of social channels.
 
-## Edition 1
+## Edition 2
 
 Profile layout
 
@@ -10,4 +10,4 @@ Profile layout
 
 ### Profile layout
 
-Brings social channels, contact options and sharing tools together in a compact design.
+Matches the sky to local daylight without requesting precise location and keeps the share window close button centered.
