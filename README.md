@@ -2,7 +2,7 @@
 
 A customizable profile page for presenting a collection of social channels.
 
-## Edition 2
+## Edition 3
 
 Profile layout
 
